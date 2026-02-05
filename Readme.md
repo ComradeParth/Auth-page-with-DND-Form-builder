@@ -35,23 +35,4 @@ A robust full-stack authentication system built with the **MERN stack** (MongoDB
 * JWT (jsonwebtoken) & Bcryptjs
 * Dotenv & Cors
 
-## 🚀 Getting Started
 
-Follow these steps to run the project locally.
-
-### Prerequisites
-* Node.js (v14 or higher)
-* MongoDB (Local or Atlas URI)
-
-### Installation
-
-1. **Clone the repository**
-   ```bash
-   git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
-   cd your-repo-name
-
-jsonwebtoken
-
-dotenv
-
-cors
